@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday! 🎂</title>
+  <meta name="description" content="A special birthday surprise just for you!" />
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;800;900&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <!-- Progress bar -->
+  <div id="progress-bar"><div id="progress-fill"></div></div>
+
+  <!-- Floating hearts layer -->
+  <div id="floating-hearts"></div>
+  <div id="touch-particles"></div>
+
+  <!-- PHASE 1: Opening -->
+  <div id="phase-opening" class="phase active">
+    <div class="sparkle-bg"></div>
+    <div class="phase-content">
+      <div class="cake-icon bounce-in">🎂</div>
+      <div class="glass-card opening-card">
+        <p id="typing-line" class="typing-line"></p>
+        <div class="loading-bar-wrap"><div id="loading-bar" class="loading-bar"></div></div>
+        <p id="loading-pct" class="loading-pct">0%</p>
+      </div>
+      <button id="btn-start" class="btn-primary hidden bounce-in">✨ Inka modaledhadamaa ✨</button>
+    </div>
+  </div>
+
+  <!-- PHASE 2: Playful Chaos -->
+  <div id="phase-chaos" class="phase">
+    <div class="sparkle-bg"></div>
+    <div class="phase-content">
+      <div class="section-emoji bounce-in">🥺</div>
+      <h2 class="section-title">sare late ayindhii kani telusu gaa mundu roju night varaku strat ceyaley </h2>
+      <p class="compliment-text">Do you accept this birthday wish?</p>
+      <div id="compliment-card" class="glass-card compliment-popup hidden"></div>
+      <button id="btn-yes" class="btn-primary btn-yes">Yes! 🥰</button>
+      <button id="btn-no" class="btn-secondary btn-no">No 😤</button>
+      <div id="emoji-burst" class="emoji-burst"></div>
+      <div id="fake-popup" class="fake-popup hidden"></div>
+    </div>
+  </div>
+
+  <!-- PHASE 3: Message Cards -->
+  <div id="phase-cards" class="phase">
+    <div class="sparkle-bg"></div>
+    <div class="phase-content cards-content">
+      <h2 class="section-title bounce-in">Konni nipu lanti nijaluu🤣🤣... 💫</h2>
+      <div id="cards-container" class="cards-container"></div>
+      <button id="btn-cards-continue" class="btn-primary hidden">Next ki podamaaa ✨</button>
+    </div>
+  </div>
+
+  <!-- PHASE 4: Story -->
+  <div id="phase-story" class="phase">
+    <div class="sparkle-bg"></div>
+    <div class="phase-content">
+      <div id="story-emoji" class="story-emoji">🌅</div>
+      <p id="story-text" class="story-text">Inko year world somehow survive ayyindi…</p>
+      <div id="story-dots" class="story-dots"></div>
+      <button id="btn-story-next" class="btn-primary story-next-btn">chadivindhi chal ley kani konuu ➡️</button>
+    </div>
+  </div>
+
+  <!-- PHASE 5: Grand Finale -->
+  <div id="phase-finale" class="phase">
+    <div class="finale-bg">
+      <div class="finale-gradient"></div>
+    </div>
+    <div id="confetti-container" class="confetti-container"></div>
+    <div id="fireworks-container" class="fireworks-container"></div>
+    <div id="rising-emojis" class="rising-emojis-container"></div>
+    <div id="sparkles-container" class="sparkles-container"></div>
+    <div class="phase-content finale-content">
+      <div id="finale-title" class="finale-title hidden">
+        <h1 class="mega-title">Happy Birthdayyy! 🎉</h1>
+        <p class="friend-name glow-text">{{Creeeeeee}}</p>
+      </div>
+      <div id="finale-cake" class="finale-cake hidden">🎂</div>
+      <div id="finale-message" class="glass-card finale-message hidden">
+        <p class="msg-highlight">Today is all about <span class="text-gradient">you</span>.</p>
+        <p class="msg-body">You bring so much light and joy into the lives of everyone around you. Your laughter is contagious, your kindness is boundless, and your spirit is absolutely infectious.</p>
+        <p class="msg-body">May this year bring you everything your beautiful heart desires — endless happiness, wild adventures, and all the snickers you can eat!🍫</p>
+        <p class="msg-body">🖐🏻🔴🟢🔵🟣🟠🟡🖐🏻</p>
+
+        <p class="msg-sign">ok naa sreeeeeeeeee garuuuu</p>
+      </div>
+      <button id="btn-replay" class="btn-primary hidden">🔄 malli cudali antey nokuu</button>
+      <div id="easter-egg" class="easter-egg">✦</div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
